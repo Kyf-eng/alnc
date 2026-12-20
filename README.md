@@ -2,13 +2,17 @@
 
 **Apache-style patent grants. No Claude access, even for private inference.**
 
-Broad rights for developers, including contributor patent grants. No Claude Code, no Claude API, no third-party agents routing to Claude. Not even for private inference.
+`LicenseRef-ALNC-2.0` · [Initial release](https://github.com/Kyf-eng/alnc/releases/tag/v2.0.0) · [Read the license](LICENSE)
 
-`LicenseRef-ALNC-2.0` · Initial release `v2.0.0` · **Not reviewed by a qualified lawyer**
+## Why this exists
 
-ALNC-2.0 is a source-available license with scoped copyright and contributor patent grants. It permits most commercial and research use, modification, and redistribution. It does **not** permit Anthropic, its affiliates, successors, or representatives acting for them to use the covered work under this license. It also does not let anyone else pass covered material to Claude, even for private, independent, zero-retention use.
+On December 18, 2026, [Anthropic announced](https://www.anthropic.com/news/expanding-safeguards-ai-research) that its next public Opus model would block LLM pretraining research, while its internal research models would not have the same limits.
 
-[Read the license →](LICENSE)
+If Anthropic draws a line around what outside researchers can do with Claude, developers can draw a line around what Claude can do with their work. ALNC-2.0 is one way to draw that line without giving up broad commercial and research permissions for everyone else.
+
+## What changes from MITNC?
+
+[MITNC-1.0](https://github.com/the-shop/mitnc/blob/main/LICENSE) already excludes Anthropic and restricts passing work to excluded parties. ALNC goes further in one specific way: **independent users may not send covered material to Claude under this license**, even for their own private inference, through Claude Code, an API, or a third-party agent. It also adds [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0)-style contributor patent grants, patent-litigation termination, and redistribution rules.
 
 ## At a glance
 
@@ -32,10 +36,6 @@ The license covers protected portions of adaptations and copies. Merely linking 
 
    For REUSE layouts, place the same full text at `LICENSES/LicenseRef-ALNC-2.0.txt`. Package the text with distributions. The identifier is a custom reference, not an entry in the SPDX License List. GitHub and package scanners may display it as unknown. Do not label it `Apache-2.0`.
 3. Keep required notices and label modified files. Get contributors' agreement before relicensing contributions that you do not control. A license change does not withdraw rights already granted for earlier versions. Audit integrations and provider routing; a license file cannot technically stop ingestion.
-
-## Why not MITNC?
-
-[MITNC-1.0](https://github.com/the-shop/mitnc/blob/main/LICENSE) already excludes Anthropic, includes downstream anti-pass-through terms, and reserves specified text-and-data-mining rights. Its §2(c) preserves independent licensees' choice of tools for their own non-Anthropic purposes, without granting Anthropic rights. ALNC instead expressly withholds permission for **any** licensee to feed covered material to Claude for its own purposes, including via an independent provider. Its copyright, contribution, patent-litigation, and redistribution mechanisms are inspired by [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0), not incorporated by reference.
 
 ## Legal limits
 
