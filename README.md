@@ -1,6 +1,6 @@
 # ALNC-2.0
 
-**Fuck Claude. Fuck Anthropic.**
+**Apache-style patent grants. No Claude access, even for private inference.**
 
 Broad rights for developers, including contributor patent grants. No Claude Code, no Claude API, no third-party agents routing to Claude. Not even for private inference.
 
